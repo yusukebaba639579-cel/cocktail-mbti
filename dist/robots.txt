@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://cocktail-type-baba-1203.littledate64.chatgpt.site/sitemap.xml
