@@ -127,3 +127,5 @@ label,legend,button,input,select,textarea{letter-spacing:.025em}
 
 .photo-art,.pair-picks .photo-art{height:auto;aspect-ratio:1}.photo-art img{object-position:center}.photo-credits{padding-top:16px}.photo-credits summary{cursor:pointer}
 
+
+.optional-settings{margin:20px 0;border:1px solid #536071;border-radius:12px;padding:16px}.optional-settings summary{cursor:pointer;font-size:1rem;line-height:1.6}.optional-settings[open] summary{margin-bottom:20px}.optional-settings .check{margin-top:20px}.optional-settings select{margin-bottom:16px}

@@ -118,5 +118,101 @@
     "pexelsId": 7216002,
     "source": "https://www.pexels.com/photo/7216002/",
     "illustrative": false
+  },
+  "manhattan": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "aviation": {
+    "pexelsId": 17043046,
+    "source": "https://www.pexels.com/photo/17043046/",
+    "illustrative": true,
+    "assetId": "china-blue"
+  },
+  "boulevardier": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "last-word": {
+    "pexelsId": 20203980,
+    "source": "https://www.pexels.com/photo/20203980/",
+    "illustrative": true,
+    "assetId": "margarita"
+  },
+  "french-75": {
+    "pexelsId": 10403547,
+    "source": "https://www.pexels.com/photo/10403547/",
+    "illustrative": true,
+    "assetId": "spritzer"
+  },
+  "bellini": {
+    "pexelsId": 19523854,
+    "source": "https://www.pexels.com/photo/19523854/",
+    "illustrative": true,
+    "assetId": "fuzzy-navel"
+  },
+  "mimosa": {
+    "pexelsId": 38896683,
+    "source": "https://www.pexels.com/photo/38896683/",
+    "illustrative": true,
+    "assetId": "screwdriver"
+  },
+  "sex-on-the-beach": {
+    "pexelsId": 8679426,
+    "source": "https://www.pexels.com/photo/8679426/",
+    "illustrative": true,
+    "assetId": "tequila-sunrise"
+  },
+  "old-fashioned": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true,
+    "assetId": "amaretto-ginger"
+  },
+  "alexander": {
+    "pexelsId": 6328975,
+    "source": "https://www.pexels.com/photo/6328975/",
+    "illustrative": true,
+    "assetId": "kahlua-milk"
+  },
+  "americano": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "kir-royale": {
+    "pexelsId": 14978299,
+    "source": "https://www.pexels.com/photo/14978299/",
+    "illustrative": true,
+    "assetId": "kir"
+  },
+  "rusty-nail": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true,
+    "assetId": "amaretto-ginger"
+  },
+  "grasshopper": {
+    "pexelsId": 13906952,
+    "source": "https://www.pexels.com/photo/13906952/",
+    "illustrative": true,
+    "assetId": "pina-colada"
+  },
+  "whiskey-sour": {
+    "pexelsId": 36580798,
+    "source": "https://www.pexels.com/photo/36580798/",
+    "illustrative": true,
+    "assetId": "daiquiri"
+  },
+  "cosmopolitan": {
+    "pexelsId": 16148201,
+    "source": "https://www.pexels.com/photo/16148201/",
+    "illustrative": true,
+    "assetId": "cassis-orange"
   }
 }
