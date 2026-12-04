@@ -124,3 +124,6 @@ label,legend,button,input,select,textarea{letter-spacing:.025em}
 .recipe-photo{width:100%;max-height:480px;object-fit:contain;background:#202b3a;border-radius:16px}
 .photo-credits{color:var(--muted)}.photo-credits a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:800px){.hero-photo{margin:30px auto 20px;width:100%;max-width:430px;height:360px;border-radius:100px 100px 16px 16px}.detail-art .photo-art{height:300px}}
+
+.photo-art,.pair-picks .photo-art{height:auto;aspect-ratio:1}.photo-art img{object-position:center}.photo-credits{padding-top:16px}.photo-credits summary{cursor:pointer}
+

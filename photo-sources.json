@@ -1,0 +1,122 @@
+{
+  "china-blue": {
+    "pexelsId": 17043046,
+    "source": "https://www.pexels.com/photo/17043046/",
+    "illustrative": true
+  },
+  "negroni": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": false
+  },
+  "kir": {
+    "pexelsId": 14978299,
+    "source": "https://www.pexels.com/photo/14978299/",
+    "illustrative": true
+  },
+  "fuzzy-navel": {
+    "pexelsId": 19523854,
+    "source": "https://www.pexels.com/photo/19523854/",
+    "illustrative": true
+  },
+  "tequila-sunrise": {
+    "pexelsId": 8679426,
+    "source": "https://www.pexels.com/photo/8679426/",
+    "illustrative": true
+  },
+  "pina-colada": {
+    "pexelsId": 13906952,
+    "source": "https://www.pexels.com/photo/13906952/",
+    "illustrative": false
+  },
+  "gin-tonic": {
+    "pexelsId": 7841374,
+    "source": "https://www.pexels.com/photo/7841374/",
+    "illustrative": false
+  },
+  "kahlua-milk": {
+    "pexelsId": 6328975,
+    "source": "https://www.pexels.com/photo/6328975/",
+    "illustrative": true
+  },
+  "cassis-orange": {
+    "pexelsId": 16148201,
+    "source": "https://www.pexels.com/photo/16148201/",
+    "illustrative": true
+  },
+  "daiquiri": {
+    "pexelsId": 36580798,
+    "source": "https://www.pexels.com/photo/36580798/",
+    "illustrative": true
+  },
+  "amaretto-ginger": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true
+  },
+  "margarita": {
+    "pexelsId": 20203980,
+    "source": "https://www.pexels.com/photo/20203980/",
+    "illustrative": false
+  },
+  "screwdriver": {
+    "pexelsId": 38896683,
+    "source": "https://www.pexels.com/photo/38896683/",
+    "illustrative": true
+  },
+  "moscow-mule": {
+    "pexelsId": 10779231,
+    "source": "https://www.pexels.com/photo/10779231/",
+    "illustrative": false
+  },
+  "cuba-libre": {
+    "pexelsId": 34519683,
+    "source": "https://www.pexels.com/photo/34519683/",
+    "illustrative": true
+  },
+  "spritzer": {
+    "pexelsId": 10403547,
+    "source": "https://www.pexels.com/photo/10403547/",
+    "illustrative": true
+  },
+  "shandy": {
+    "pexelsId": 12946715,
+    "source": "https://www.pexels.com/photo/12946715/",
+    "illustrative": true
+  },
+  "virgin-mojito": {
+    "pexelsId": 7259042,
+    "source": "https://www.pexels.com/photo/7259042/",
+    "illustrative": true
+  },
+  "sunset-fizz": {
+    "pexelsId": 8679426,
+    "source": "https://www.pexels.com/photo/8679426/",
+    "illustrative": true
+  },
+  "berry-soda": {
+    "pexelsId": 18142605,
+    "source": "https://www.pexels.com/photo/18142605/",
+    "illustrative": true
+  },
+  "pineapple-cooler": {
+    "pexelsId": 19523854,
+    "source": "https://www.pexels.com/photo/19523854/",
+    "illustrative": true
+  },
+  "ginger-lime": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true
+  },
+  "mojito": {
+    "pexelsId": 7259042,
+    "source": "https://www.pexels.com/photo/7259042/",
+    "illustrative": false
+  },
+  "martini": {
+    "pexelsId": 7216002,
+    "source": "https://www.pexels.com/photo/7216002/",
+    "illustrative": false
+  }
+}

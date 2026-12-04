@@ -6,4 +6,5 @@ fs.writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\n');console.log(`Gen
 
 require('./seo.cjs');
 
-for(const id of ["mojito","martini"]){const p="dist/recipes/"+id+"/index.html";let h=fs.readFileSync(p,"utf8");h=h.replace("</h1>","</h1><img class=\"recipe-photo\" src=\"/images/"+id+"-720.webp\" width=\"720\" height=\"1080\" alt=\"カクテルの盛り付け例\" loading=\"lazy\"><p class=\"small muted\">写真は盛り付け例です。</p>");fs.writeFileSync(p,h);}
+const photos=JSON.parse(fs.readFileSync("photo-sources.json","utf8"));
+for(const r of ctx.recipes){const p="dist/recipes/"+r.id+"/index.html";let h=fs.readFileSync(p,"utf8");h=h.replace("</h1>",`</h1><img class="recipe-photo" src="/images/${r.id}-720.webp" srcset="/images/${r.id}-360.webp 360w, /images/${r.id}-720.webp 720w" sizes="(max-width:800px) 90vw, 720px" width="720" height="720" alt="${esc(r.name)}のイメージ写真" loading="lazy" decoding="async"><p class="small muted">写真はイメージです。実際の材料・色・盛り付けとは異なる場合があります。 <a href="${photos[r.id].source}" target="_blank" rel="noopener noreferrer">写真の出典（Pexels）</a></p>`);fs.writeFileSync(p,h);}
