@@ -5,3 +5,5 @@ for(const t of ctx.types){fs.mkdirSync(`dist/types/${t.toLowerCase()}`,{recursiv
 fs.writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\n');console.log(`Generated ${ctx.recipes.length} recipe pages and ${ctx.types.length} type pages.`);
 
 require('./seo.cjs');
+
+for(const id of ["mojito","martini"]){const p="dist/recipes/"+id+"/index.html";let h=fs.readFileSync(p,"utf8");h=h.replace("</h1>","</h1><img class=\"recipe-photo\" src=\"/images/"+id+"-720.webp\" width=\"720\" height=\"1080\" alt=\"カクテルの盛り付け例\" loading=\"lazy\"><p class=\"small muted\">写真は盛り付け例です。</p>");fs.writeFileSync(p,h);}

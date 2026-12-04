@@ -113,3 +113,14 @@ label,legend,button,input,select,textarea{letter-spacing:.025em}
 .conversation h3{font-family:var(--font-display);font-size:22px;font-weight:500;letter-spacing:.04em}
 @media(max-width:800px){.brand{font-size:23px}.hero h1{font-size:32px;line-height:1.85}.section-title h2{font-size:25px}.card h3{font-size:18px}.conversation h3{font-size:21px}}
 @media(max-width:420px){.hero h1{font-size:28px;letter-spacing:.015em}.brand{font-size:21px}.section-title h2{font-size:23px}}
+
+.hero-photo{position:relative;margin:20px 0 20px 32px;height:460px;overflow:hidden;border-radius:160px 160px 20px 20px;border:1px solid #6e81974d}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.hero-photo:after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#172334b8);pointer-events:none}
+.hero-photo figcaption{position:absolute;bottom:24px;left:24px;right:24px;z-index:1;color:#fff;text-align:center;font-family:var(--font-display);letter-spacing:.08em}
+.photo-art img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}
+.detail-art .photo-art{height:360px}
+.detail-art .photo-art img{object-fit:contain;background:#202b3a}
+.recipe-photo{width:100%;max-height:480px;object-fit:contain;background:#202b3a;border-radius:16px}
+.photo-credits{color:var(--muted)}.photo-credits a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.hero-photo{margin:30px auto 20px;width:100%;max-width:430px;height:360px;border-radius:100px 100px 16px 16px}.detail-art .photo-art{height:300px}}
