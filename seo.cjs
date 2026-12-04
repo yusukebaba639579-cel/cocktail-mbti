@@ -3,7 +3,7 @@ const origin = 'https://cocktail-type-baba-1203.littledate64.chatgpt.site';
 const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync('dist/data.js','utf8')+';this.recipes=RECIPES;this.types=TYPES;',c);
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const json = x => JSON.stringify(x).replace(/</g,'\\u003c');
-const pages = [{path:'/', title:'カクテル診断・レシピ24選｜MBTIと好みで選ぶ | Cocktail Type', description:'MBTIの16タイプと味の好みから、おすすめのカクテルを無料で診断。定番カクテルからノンアルコールまで24種類の材料・分量・作り方を紹介。登録不要で、おうちで楽しむ一杯を探せます。'}];
+const pages = [{path:'/', title:'MBTIで会話がはじまる｜ふたりのカクテル選び | Cocktail Type', description:'マッチングアプリや初デートの会話に。ふたりのMBTI・16タイプと味の好みから、一杯と会話のお題を提案。送れるメッセージ例やノンアルコールも、登録不要で楽しめます。'}];
 for(const r of c.recipes) pages.push({path:'/recipes/'+r.id+'/',title:r.name+'の作り方・材料と分量 | Cocktail Type',description:r.name+'の家庭向けレシピ。'+r.description+' 材料と1杯分の分量、'+r.method+'での作り方を紹介します。',name:r.name});
 for(const t of c.types) pages.push({path:'/types/'+t.toLowerCase()+'/',title:t+'におすすめのカクテル・レシピ | Cocktail Type',description:t+'のイメージから選ぶカクテルを紹介。味の特徴と材料・作り方をチェックできます。性格タイプによる推薦はエンターテインメントとして、実際の味の好みを優先して楽しめます。',name:t+'におすすめのカクテル'});
 for(const p of pages) {
