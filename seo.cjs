@@ -13,7 +13,7 @@ for(const p of pages) {
  const ld=p.path==='/'?{'@context':'https://schema.org','@type':'WebSite',name:'Cocktail Type',url,description:p.description,inLanguage:'ja'}:{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Cocktail Type',item:origin+'/'},{'@type':'ListItem',position:2,name:p.name,item:url}]};
  html=html.replace('</head>','<!-- seo-head --><link rel="canonical" href="'+url+'"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="Cocktail Type"><meta property="og:title" content="'+esc(p.title)+'"><meta property="og:description" content="'+esc(p.description)+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+json(ld)+'</script><!-- /seo-head --></head>');
  if(p.path==='/'){
-  html=html.replace('今のあなたを、教えて。','好みから見つけるカクテル診断').replace('次のお気に入りを探そう。','カクテルレシピ図鑑・40種類');
+  html=html.replace('今のあなたを、教えて。','好みから見つけるカクテル診断').replace('次のお気に入りを探そう。','カクテルレシピ図鑑・64種類');
   const nav='<section id="recipe-index"><h2>カクテルの材料・作り方を読む</h2><p>定番からノンアルコールまで、1杯分の材料と作り方を紹介します。</p><ul class="seo-links">'+c.recipes.map(r=>'<li><a href="/recipes/'+r.id+'/">'+esc(r.name)+'の作り方</a></li>').join('')+'</ul><h2>16タイプ別のおすすめカクテル</h2><p>性格タイプは一杯を選ぶきっかけに。味の好みを優先した診断も楽しめます。</p><ul class="seo-links">'+c.types.map(t=>'<li><a href="/types/'+t.toLowerCase()+'/">'+t+'のおすすめ</a></li>').join('')+'</ul></section>';
   html=html.replace(/<!-- seo-index -->[\s\S]*?<!-- \/seo-index -->/,'').replace('</main>','<!-- seo-index -->'+nav+'<!-- /seo-index --></main>');
  }

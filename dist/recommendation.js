@@ -1,21 +1,21 @@
 // Editorial pairings for conversation, not a scientific prediction of taste.
 const TYPE_PICKS={
- INTJ:['martini','manhattan','negroni','boulevardier'],
- INTP:['aviation','china-blue','last-word','daiquiri'],
- ENTJ:['boulevardier','negroni','manhattan','old-fashioned'],
- ENTP:['last-word','mojito','moscow-mule','aviation'],
- INFJ:['french-75','kir','spritzer','kir-royale'],
- INFP:['bellini','fuzzy-navel','amaretto-ginger','grasshopper'],
- ENFJ:['mimosa','tequila-sunrise','kir-royale','french-75'],
- ENFP:['sex-on-the-beach','pina-colada','tequila-sunrise','bellini'],
- ISTJ:['old-fashioned','gin-tonic','manhattan','rusty-nail'],
- ISFJ:['alexander','kahlua-milk','amaretto-ginger','bellini'],
- ESTJ:['americano','negroni','old-fashioned','gin-tonic'],
- ESFJ:['kir-royale','cassis-orange','shandy','mimosa'],
- ISTP:['rusty-nail','daiquiri','martini','whiskey-sour'],
- ISFP:['grasshopper','amaretto-ginger','alexander','pina-colada'],
- ESTP:['whiskey-sour','margarita','cuba-libre','moscow-mule'],
- ESFP:['cosmopolitan','screwdriver','sex-on-the-beach','mimosa']
+ INTJ:["martini","vieux-carre","hanky-panky","manhattan","negroni","boulevardier"],
+ INTP:["aviation","trinidad-sour","corpse-reviver-2","china-blue","last-word","daiquiri"],
+ ENTJ:["boulevardier","penicillin","sazerac","negroni","manhattan","old-fashioned"],
+ ENTP:["last-word","gin-basil-smash","spicy-fifty","mojito","moscow-mule","aviation"],
+ INFJ:["french-75","south-side","kir","spritzer","kir-royale"],
+ INFP:["bellini","clover-club","fuzzy-navel","amaretto-ginger","grasshopper"],
+ ENFJ:["mimosa","paloma","tequila-sunrise","kir-royale","french-75"],
+ ENFP:["sex-on-the-beach","jungle-bird","pina-colada","tequila-sunrise","bellini"],
+ ISTJ:["old-fashioned","black-russian","gin-tonic","manhattan","rusty-nail"],
+ ISFJ:["alexander","bees-knees","irish-coffee","kahlua-milk","amaretto-ginger","bellini"],
+ ESTJ:["americano","dark-n-stormy","mint-julep","negroni","old-fashioned","gin-tonic"],
+ ESFJ:['kir-royale','paloma','bramble','cassis-orange','shandy','mimosa'],
+ ISTP:["rusty-nail","stinger","daiquiri","martini","whiskey-sour"],
+ ISFP:["grasshopper","bramble","french-connection","amaretto-ginger","alexander","pina-colada"],
+ ESTP:["whiskey-sour","paper-plane","naked-and-famous","margarita","cuba-libre","moscow-mule"],
+ ESFP:["cosmopolitan","espresso-martini","new-york-sour","screwdriver","sex-on-the-beach","mimosa"]
 };
 const TYPE_MOODS={INTJ:'端正な香りと奥行き',INTP:'意外な素材の組み合わせ',ENTJ:'力強い香りと余韻',ENTP:'ひとひねりある爽快感',INFJ:'繊細な香りと静かな華やかさ',INFP:'やわらかな果実の香り',ENFJ:'乾杯を彩る明るい色',ENFP:'遊び心のあるトロピカル感',ISTJ:'長く愛される定番の味',ISFJ:'やさしい甘さとくつろぎ',ESTJ:'輪郭のあるクラシックな味',ESFJ:'親しみやすい華やかさ',ISTP:'シンプルな材料のバランス',ISFP:'色と香りを楽しむ一杯',ESTP:'鮮やかな酸味と爽快感',ESFP:'気分が上がる色と果実感'};
 function drinkAllowed(r,strength='any'){
@@ -31,7 +31,7 @@ function recommend({type='',tastes=[],strength='any',scene='',easy=false,history
  const pool=RECIPES.filter(r=>drinkAllowed(r,strength)&&(!easy||r.method==='ビルド')&&!exclude.includes(r.id));
  const ranked=pool.map(r=>{
   const i=picks.indexOf(r.id);
-  const exact=i<0?0:160-i*15;
+  const exact=i<0?0:160-i*12;
   const similarity=type?Math.max(...r.types.map(t=>[...t].filter((x,j)=>x===type[j]).length))*5:0;
   const taste=r.tastes.filter(t=>tastes.includes(t)).length;
   return {r,score:exact+similarity+(taste?220+Math.min(taste-1,2)*15:0)+(r.scene===scene?12:0)};

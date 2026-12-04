@@ -214,5 +214,149 @@
     "source": "https://www.pexels.com/photo/16148201/",
     "illustrative": true,
     "assetId": "cassis-orange"
+  },
+  "penicillin": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true,
+    "assetId": "amaretto-ginger"
+  },
+  "paper-plane": {
+    "pexelsId": 8679426,
+    "source": "https://www.pexels.com/photo/8679426/",
+    "illustrative": true,
+    "assetId": "tequila-sunrise"
+  },
+  "naked-and-famous": {
+    "pexelsId": 36580798,
+    "source": "https://www.pexels.com/photo/36580798/",
+    "illustrative": true,
+    "assetId": "daiquiri"
+  },
+  "jungle-bird": {
+    "pexelsId": 8679426,
+    "source": "https://www.pexels.com/photo/8679426/",
+    "illustrative": true,
+    "assetId": "tequila-sunrise"
+  },
+  "espresso-martini": {
+    "pexelsId": 6328975,
+    "source": "https://www.pexels.com/photo/6328975/",
+    "illustrative": true,
+    "assetId": "kahlua-milk"
+  },
+  "bramble": {
+    "pexelsId": 18142605,
+    "source": "https://www.pexels.com/photo/18142605/",
+    "illustrative": true,
+    "assetId": "berry-soda"
+  },
+  "bees-knees": {
+    "pexelsId": 38896683,
+    "source": "https://www.pexels.com/photo/38896683/",
+    "illustrative": true,
+    "assetId": "screwdriver"
+  },
+  "gin-basil-smash": {
+    "pexelsId": 7259042,
+    "source": "https://www.pexels.com/photo/7259042/",
+    "illustrative": true,
+    "assetId": "mojito"
+  },
+  "spicy-fifty": {
+    "pexelsId": 20203980,
+    "source": "https://www.pexels.com/photo/20203980/",
+    "illustrative": true,
+    "assetId": "margarita"
+  },
+  "trinidad-sour": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "sazerac": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true,
+    "assetId": "amaretto-ginger"
+  },
+  "vieux-carre": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "corpse-reviver-2": {
+    "pexelsId": 7216002,
+    "source": "https://www.pexels.com/photo/7216002/",
+    "illustrative": true,
+    "assetId": "martini"
+  },
+  "hanky-panky": {
+    "pexelsId": 31035649,
+    "source": "https://www.pexels.com/photo/31035649/",
+    "illustrative": true,
+    "assetId": "negroni"
+  },
+  "stinger": {
+    "pexelsId": 7216002,
+    "source": "https://www.pexels.com/photo/7216002/",
+    "illustrative": true,
+    "assetId": "martini"
+  },
+  "french-connection": {
+    "pexelsId": 29097095,
+    "source": "https://www.pexels.com/photo/29097095/",
+    "illustrative": true,
+    "assetId": "amaretto-ginger"
+  },
+  "dark-n-stormy": {
+    "pexelsId": 34519683,
+    "source": "https://www.pexels.com/photo/34519683/",
+    "illustrative": true,
+    "assetId": "cuba-libre"
+  },
+  "paloma": {
+    "pexelsId": 10403547,
+    "source": "https://www.pexels.com/photo/10403547/",
+    "illustrative": true,
+    "assetId": "spritzer"
+  },
+  "black-russian": {
+    "pexelsId": 34519683,
+    "source": "https://www.pexels.com/photo/34519683/",
+    "illustrative": true,
+    "assetId": "cuba-libre"
+  },
+  "mint-julep": {
+    "pexelsId": 7259042,
+    "source": "https://www.pexels.com/photo/7259042/",
+    "illustrative": true,
+    "assetId": "mojito"
+  },
+  "irish-coffee": {
+    "pexelsId": 6328975,
+    "source": "https://www.pexels.com/photo/6328975/",
+    "illustrative": true,
+    "assetId": "kahlua-milk"
+  },
+  "new-york-sour": {
+    "pexelsId": 14978299,
+    "source": "https://www.pexels.com/photo/14978299/",
+    "illustrative": true,
+    "assetId": "kir"
+  },
+  "clover-club": {
+    "pexelsId": 18142605,
+    "source": "https://www.pexels.com/photo/18142605/",
+    "illustrative": true,
+    "assetId": "berry-soda"
+  },
+  "south-side": {
+    "pexelsId": 7259042,
+    "source": "https://www.pexels.com/photo/7259042/",
+    "illustrative": true,
+    "assetId": "mojito"
   }
 }
